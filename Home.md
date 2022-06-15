@@ -20,21 +20,21 @@
 |2022-03-08|[회의록](https://candied-literature-ad0.notion.site/13-2022-03-08-2cea2953f5374edb9bc309c937171635)|주간 회의|
 |2022-03-15|[회의록](https://candied-literature-ad0.notion.site/14-2022-03-15-daddea10cafc43db9674cf4d89383914)|주간 회의|
 |2022-03-17|[회의록](https://candied-literature-ad0.notion.site/15-2022-03-17-449fc6a9f60c443586e92829f462b1dd)|주간 회의|
-|2022-03-21|[회의록]()|주간 회의|
-||[회의록](https://candied-literature-ad0.notion.site/16-2022-03-21-e3a3229335ef490ca170fe7b05f23aa8)|스탠드 업|
-||[회의록](https://candied-literature-ad0.notion.site/1-8e260d1921cb46eea9aecdbb3abac664)|스탠드 업|
-||[회의록](https://candied-literature-ad0.notion.site/3-OAuth2-Jwt-1718376a0dd745088adeff3d7d9a68ce)|스탠드 업|
-||[회의록](https://candied-literature-ad0.notion.site/4-f85b7f33c71c4103b3ed4774a20d543b)|스탠드 업|
+|2022-03-21|[회의록](https://candied-literature-ad0.notion.site/16-2022-03-21-e3a3229335ef490ca170fe7b05f23aa8)|주간 회의|
+|1차|[회의록](https://candied-literature-ad0.notion.site/16-2022-03-21-e3a3229335ef490ca170fe7b05f23aa8)|스탠드 업|
+|2차|[회의록](https://candied-literature-ad0.notion.site/1-8e260d1921cb46eea9aecdbb3abac664)|스탠드 업|
+|3차|[회의록](https://candied-literature-ad0.notion.site/3-OAuth2-Jwt-1718376a0dd745088adeff3d7d9a68ce)|스탠드 업|
+|4차|[회의록](https://candied-literature-ad0.notion.site/4-f85b7f33c71c4103b3ed4774a20d543b)|스탠드 업|
 |2022-03-28|[회의록](https://candied-literature-ad0.notion.site/17-2022-03-28-b5946b284e3b45faa61a649df6445832)|주간 회의|
 
 # **4월 회의록**
 |날짜|링크|설명|
 |-----|-----|-----|
 |2022-04-01|[회의록](https://candied-literature-ad0.notion.site/18-2022-04-01-2ebdb90e03264f85a738416f95504710)|주간 회의|
-||[회의록](https://candied-literature-ad0.notion.site/5-b334c4a440d242f0be1ef8eee4e64e53)|스탠드 업|
-||[회의록](https://candied-literature-ad0.notion.site/6-05a5d98e0c6446f48e6d735c619200ed)|스탠드 업|
+|5차|[회의록](https://candied-literature-ad0.notion.site/5-b334c4a440d242f0be1ef8eee4e64e53)|스탠드 업|
+|6차|[회의록](https://candied-literature-ad0.notion.site/6-05a5d98e0c6446f48e6d735c619200ed)|스탠드 업|
 |2022-04-18|[회의록](https://candied-literature-ad0.notion.site/19-2022-04-18-939e8f910c0748a886a2f32e1e2b7f0b)|주간 회의|
-||[회의록](https://candied-literature-ad0.notion.site/7-d8c2b22228b144bb84e84b2b6d2a07f3)|스탠드 업|
+|7차|[회의록](https://candied-literature-ad0.notion.site/7-d8c2b22228b144bb84e84b2b6d2a07f3)|스탠드 업|
 |2022-04-25|[회의록](https://candied-literature-ad0.notion.site/20-2022-04-25-7bb32f727ac9441a9919828b310a9625)|주간 회의|
 
 
@@ -42,7 +42,7 @@
 # **5월 회의록**
 |날짜|링크|설명|
 |-----|-----|-----|
-||[회의록](https://candied-literature-ad0.notion.site/8-8656d6fd5aab424980752d06fa36e4ad)|스탠드 업|
+|8차|[회의록](https://candied-literature-ad0.notion.site/8-8656d6fd5aab424980752d06fa36e4ad)|스탠드 업|
 |2022-05-09|[회의록](https://candied-literature-ad0.notion.site/21-2022-05-09-3cf5d9b3004642abafe1640c1c62b528)|주간 회의|
 
 # **6월 회의록**
