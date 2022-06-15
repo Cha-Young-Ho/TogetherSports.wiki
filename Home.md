@@ -1,6 +1,6 @@
 # **2월 회의록**
 |날짜|링크|
-|-----|-----|
+|-----|-----|-----|
 |2022-02-04|[회의록](https://candied-literature-ad0.notion.site/1-2022-02-04-51ae58e7204a495f8d25990b10d6a59c)|주간 회의|
 |2022-02-06|[회의록](https://candied-literature-ad0.notion.site/2-2022-02-06-dc0714eb97f04eaf880f3db0f06a05ef)|주간 회의|
 |2022-02-07|[회의록](https://candied-literature-ad0.notion.site/3-2022-02-07-92a8d552b4234618b6f8f4cf6aa0857d)|주간 회의|
