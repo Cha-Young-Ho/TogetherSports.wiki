@@ -52,6 +52,10 @@
 |2022-06-13|[회의록](https://candied-literature-ad0.notion.site/23-2022-06-13-eb1758cc325d4949af388a413490f833)|주간 회의|
 
 # ERD
+![DB ERD](https://user-images.githubusercontent.com/79268661/173769726-465dc045-cfe3-4f39-936e-9435df737165.png)
+
+
 
 # 시퀀스 다이어그램
+
 
