@@ -51,4 +51,7 @@
 |2022-06-06|[회의록](https://candied-literature-ad0.notion.site/22-2022-06-06-7e70cf702b5449ffa926255fa8127843)|주간 회의|
 |2022-06-13|[회의록](https://candied-literature-ad0.notion.site/23-2022-06-13-eb1758cc325d4949af388a413490f833)|주간 회의|
 
+# ERD
+
+# 시퀀스 다이어그램
 
